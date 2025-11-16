@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🌦 SkyTrack</title>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1163/1163661.png" type="image/png">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>🌦 SkyTrack</h1>
+      <div class="search-bar">
+        <input type="text" id="city-input" placeholder="Enter city name">
+        <button id="search-btn">🔍</button>
+        <button id="loc-btn" title="Use my location">📍</button>
+        <button id="theme-toggle" title="Toggle theme">🌙</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="current-weather">
+        <div class="weather-icon" id="big-icon"></div>
+        <div class="details">
+          <h2 id="city-name">City Name</h2>
+          <p id="condition">Condition</p>
+          <h3 id="temperature">--°C</h3>
+          <div class="extra">
+            <p>Real Feel 🌡️: <span id="realfeel">--°C</span></p>
+            <p>Humidity 💧: <span id="humidity">--%</span></p>
+            <p>Pressure 🌪️: <span id="pressure">-- hPa</span></p>
+            <p>Wind 💨: <span id="wind">-- km/h</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="forecast">
+        <h2 id="hourly-title">Today's Next Hours</h2>
+        <div class="hours" id="hourly"></div>
+        <p class="note" id="hour-note"></p>
+      </section>
+
+      <section class="forecast">
+        <h2>5-Day Forecast</h2>
+        <div class="days" id="forecast"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
